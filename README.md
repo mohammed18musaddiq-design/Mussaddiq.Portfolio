@@ -1,4 +1,3 @@
-# Mussaddiq.Portfolio
 # 👋 Hi, I'm Musaddiq
 
 ## 💼 Technical Support Engineer (L2) | Technical Lead | Aspiring Systems / Network Engineer
